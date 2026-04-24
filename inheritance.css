@@ -1,0 +1,20 @@
+div {
+    background-color: blueviolet;
+}
+/* input boxex dont inherit the parents properties */
+input {
+    background-color: inherit;
+}
+button {
+    background-color: inherit;
+}
+button:hover {
+    background-color:darkmagenta;
+    color: aqua;
+}
+button:hover {
+    color:fuchsia;
+    background-color:bisque;
+}
+
+/* these properties dont inherit like width,height,border*/

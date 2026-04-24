@@ -1,0 +1,88 @@
+#capacity {
+    height:200px;
+    width:200px;
+    background-color: rgba(0, 255, 0, 0.3); /* alpha channel- set the color capacity range 0 to 1 and 0 means hidden or 1 means origina */
+}
+/* opacity- set the opacity for the element ranges from 0 to 1 */
+ #opacity {
+    height: 200px;
+    width: 200px;
+    background-color: #3300ff;
+    opacity: 0.5;
+ }
+/** transition: transition enable you to define the transition between two states of elemnet */
+
+ #transition {
+    height: 100px;
+    width: 100px;
+    background-color: #ff00a1;
+    margin-top: 10px;
+    margin:0 auto; /* sort hand to center keep center the element */
+    /* transition in sec */
+   /* transition-duration: 1s; /* its a duration to tansition take time one state to other state as same transition */
+   /* transition-delay: 1s; /* delay to change */
+    /*border-radius: 50%;  change shape */
+    /* transition sort hand: property name| duration | styling | delay */
+    transition: margin-top 2s ease-in-out 0.2s;
+}
+#transition:hover {
+    background-color:aquamarine; 
+    margin-top: 400px;
+}
+
+/*trnasform property: this property lets you rotate, skale, skew, or translate an element */
+section {
+    margin: 100px
+}
+.transform {
+    width: 200px;
+    height: 50px;
+    text-align: center;
+    background-color: #7aa874;
+    margin: 10px;
+    border: 2px solid black;
+}
+.transform:nth-of-type(2n) {
+    background-color: #f7db6a;
+}
+.transform:nth-of-type(3n) {
+    background-color: #ebb02d;
+}
+#trans1 {
+    transform: rotate(-45deg);
+}
+#trans2 {
+    transform: scale(0.5);
+}
+/* translate property: changes the element axis alog x-axis , y-axis */
+#trans3 {
+    transform: translate(100px);
+}
+/* some rotate and change shape called skew element */
+#trans4 {
+    transform:skew(30deg);
+}
+#trans5 {
+    transform: rotate(30deg) translatex(150px);
+} 
+/* box shadow property : it adds shadow effects around an element */
+#boxshadow { 
+    width: 200px;
+    height: 50px;
+    text-align: center;
+    background-color: #8774a8;
+    margin: 10px auto;
+    margin-top:50px;
+    box-shadow: 2px 2px 8px black;
+}
+#backgroundimg {
+    width: 400px;
+    height: 200px;
+    background-color: aquamarine;
+    margin: 10px auto;
+    background-image: url(back.jpeg);
+    background-size: cover;
+    color:whitesmoke;
+    font-size: x-large;
+    text-align: center;
+}

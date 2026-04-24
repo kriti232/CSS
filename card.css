@@ -1,0 +1,56 @@
+.card {
+    min-height: 200px;
+    height: auto;
+    width: 200px;
+    border: 2px solid black;
+    display: inline-block;
+    border-radius: 5px;
+    box-shadow: 2px 2px 8px black;
+    transition: 2s;
+}
+.desc {
+    padding: 0 2px 0 2px;
+}
+img {
+    width: 100%;
+      border-radius: 5px 5px 0 0;
+}
+.card:hover {
+    box-shadow: 0 10px 16px black;
+}
+/* position: the position css property sets how an element is positioned in a document 
+the top, right, bottom, and left properties datermine the final position*/
+.stat {
+    height: 100px;
+    width:100px;
+    background-color: greenyellow;
+    text-align: center;
+    border: 3px solid black;
+    margin: 20px;
+    display: inline-block;
+    margin: 20px;
+}
+#static {
+    background-color: darkseagreen;
+    position:static;
+    top: 100px;
+    left: 100px;
+}
+#relative {
+    background-color: darkseagreen;
+    position: relative;
+    top: 100px;
+    left: 100px;
+}
+#absolute {
+    background-color: darkseagreen;
+    position: absolute;
+    top: 100px;
+    left: 1000px;
+}
+#fixed {
+     background-color: darkseagreen;
+    position: fixed;
+    top: 100px;
+    left: 100px;
+}

@@ -1,0 +1,47 @@
+#container {
+    height: 400px;
+    width: 400px;
+    background-color: azure;
+    margin: 10px auto;
+    border: 2px solid aqua;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    align-content: center;
+    border-radius: 10px;
+
+}
+#container div {
+    height: 100px;
+    width: 100px;
+    background-color: gray;
+    text-align: center;
+    margin: 5PX;
+    border: 2px solid black;
+    font-size:50px;
+    border-radius: 15%;
+    
+}
+
+#container2 {
+    height: 50px;
+    width: 900px;
+    background-color: lightpink;
+    border: 2px solid aquamarine;
+    display: flex;
+    justify-content: flex-start;
+    align-content: center;
+    border-radius: 10px;
+}
+#container2 div {
+    height: 50px;
+    width: 80px;
+    border-radius: 10px;
+    margin-left: 5px;
+    color: black;
+    text-align: center;
+    font-size: 24px;
+    line-height: 50px; 
+
+}

@@ -1,0 +1,84 @@
+/* Flexbox: it is a one-dimensional layout method for arranging items in rows or columns */
+/* it has two axis [cross axis or main axis ] */
+#container {
+    height: 300px;
+    width: 80%;
+    background-color:azure;
+    margin: 10px auto;
+    border: 2px solid black;
+    display: flex;
+    flex-direction:column;
+    justify-content:flex-start;
+    flex-wrap: wrap;
+   align-content: space-evenly; 
+}
+h1 {
+    text-align: center;
+}
+#container div {
+    height: 50px;
+    width: 300px;
+    color: white;
+    text-align: center;
+    font-size: 1.5em;
+}
+/* flexbox-direction: it sets how flex items are placed in the container, along which axis and direction */
+/* flexbox-direction:row- main axis - left to right */
+/* flexbox-direction:row reverse- main axis - right to left */
+/* flexbox-direction:column- main axis - top to buttom */
+/* flexbox-direction: column reverse- main axis - buttom to top */
+
+/* Justify content: tells how the browser distributes space between and around content items along the main axis */
+/* justify content: Flex-start;
+   justify content: flext-end
+   justify content: center
+*/
+
+/* justify content: space between; when extra space is between element so elements create space */
+/* justify content: space around; space around corner */
+/* justify content: space evenly; create equal space btw all elements */
+
+/* Flex wrap: sets weather flex items are forced onto one line or can wrap onto multiple lines */
+/* Flex-wrap: nowrap; constant no changes
+   Flex-wrap: wrap; top to buttom adjust element
+   Flex-wrap: wrap-reverse;  buttom to top adjust element
+*/
+
+/* Align items: distribute our items along the cross axis */
+ /* align-items: flex start 
+    align-items: flex-end
+    align-items: center 
+*/
+
+/* Align content: it sets the distrbution of space between and around content items along a flexbox cross axis */
+/* align-content: flex start/flex end/center;
+   align-content: space-between/space around/ evenly;
+    align-content:baseline;
+*/
+
+/* align self: aligns an item along the cross axis align items take more priority align items*/
+/* align-self: flex-start/flex-end/center;
+   align-self: baseline;
+   align-self: stretch;
+*/
+/* flex sizing: it sets how a flex item will grow or shrink to fit the space available in its flex container */
+/* flex-basis: 100px;it sets the initial main size of a flex item */
+/* flex-basis: auto; it sets the size of the item based on its content */
+
+#grn {
+    background-color: #00ff00;
+    flex-basis: 250px; /* it sets the initial main size of a flex item */
+}
+
+/* flex-grow: 1; it sets how much a flex item will grow relative to the rest of the flex items in the flex container */
+/* flex-grow: 1; it sets how much a flex item will not grow relative to the rest of the flex items in the flex container */
+/* flex-shrink: 1; it sets how much a flex item will shrink relative to the rest of the flex items in the flex container */
+
+/* Flex sorthand: it is a shorthand property that sets flex-grow, flex-shrink, and flex-basis in a single declaration */
+/* flex: 1 1 100px; it sets flex-grow, flex-shrink, and flex-basis, in a single declaration */
+/* flex: 1; it sets flex-grow, flex-shrink, and flex-basis to their default values 
+   flex: 0 1 auto; it sets flex-grow to 0, flex-shrink to 1, and flex-basis to auto
+    flex-grow: 2 (it sets the unitless )
+    flex-shrink: 1 (it sets the unitless )
+    flex-basis: 100px (it sets the initial main size of a flex item)
+*/

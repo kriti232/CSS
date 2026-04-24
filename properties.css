@@ -1,0 +1,49 @@
+ /* color property - sets the foreground (text) color and background color property show background color */
+/* {
+        color: rgb(255, 255, 212);
+        background-color: #c4f5b4;
+    }
+p {
+     color: #fff;
+     background-color: rgb(73, 205, 99);
+    }  
+button {
+         color: rgb(147, 66, 245);
+         background-color: #a5b7f3;
+        }
+ h2 {
+     color: #a645de;
+   } */
+/* text property - sets the font size, font family, and font weight */
+h1 { 
+     color: #ffa511;
+     text-align: center;
+     font-weight: 900;
+     text-decoration: double teal underline ;
+     font-size: 55px;
+     font-family: league spartan;
+     letter-spacing: 2px;
+     text-transform: uppercase;
+     line-height: 1.5x normal;
+
+} 
+h3 {
+    text-align: right;
+    text-decoration:  rgb(160, 165, 221) dotted line-through;
+}
+p { 
+    text-align: start;
+    text-align: justify;
+    font: weight 200;
+    line-height: 1.5;
+    letter-spacing: normal;
+    font-size: 15px;
+    font-family: arial;
+}
+/* font property - sets the font size, font family, and font weight */
+h2{
+    font-weight: 700;
+    text-decoration: yellow overline;
+    font-family: copperplate, monospace;
+
+}
